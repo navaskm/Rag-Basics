@@ -1,0 +1,28 @@
+3. Comparison questions
+13. What is the difference between AI and Machine Learning?
+14. What is the difference between Python and JavaScript?
+15. What is the difference between SQL and NoSQL databases?
+16. What is the difference between NLP and Machine Learning?
+17. How are AI and Python related?
+
+4. Questions requiring multiple documents
+18. How is Python used in Artificial Intelligence and Machine Learning?
+19. How does NLP use Machine Learning?
+20. How do databases support AI applications?
+21. Explain the relationship between AI, Machine Learning, and NLP.
+22. How can Python, databases, and Machine Learning work together?
+
+5. Out-of-context questions (important for RAG testing)
+These questions help you check whether your RAG system correctly handles missing information.
+23. What is the capital of Japan?
+24. Who invented Java?
+25. What is the best gaming laptop in 2026?
+26. Explain quantum physics.
+27. What is the current price of Bitcoin?
+
+6. Advanced RAG testing
+28. Explain Python without mentioning its history.
+29. Give me three real-world applications of Machine Learning.
+30. Can I build a chatbot using Python and NLP? Explain how.
+31. Explain databases as if I am a beginner.
+32. Summarize the relationship between all five topics in my knowledge base.

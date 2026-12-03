@@ -1,0 +1,17 @@
+# Environment variables
+.env
+.env.*
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Chroma database
+db/chroma_db/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
