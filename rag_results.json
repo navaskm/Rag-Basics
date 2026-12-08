@@ -1,0 +1,35 @@
+[
+  {
+    "chunk_id": 1,
+    "enhanced_content": "Important: This is fictional sample data created for software testing. It does not describe a real library or real users.\n\nRAG Multimodal Test Document\n\nPage 1\n\n1. System Overview\n\nThe Smart Library Management System (SLMS) is a fictional application designed to help a small community library manage books, members, borrowing activity, and overdue reminders. Staff use a web dashboard to register books and members. Readers can search the catalogue and view whether a book is available. The system stores catalogue records separately from borrowing transactions.",
+    "metadata": {
+      "original_content": {
+        "raw_text": "Important: This is fictional sample data created for software testing. It does not describe a real library or real users.\n\nRAG Multimodal Test Document\n\nPage 1\n\n1. System Overview\n\nThe Smart Library Management System (SLMS) is a fictional application designed to help a small community library manage books, members, borrowing activity, and overdue reminders. Staff use a web dashboard to register books and members. Readers can search the catalogue and view whether a book is available. The system stores catalogue records separately from borrowing transactions.",
+        "tables_html": [],
+        "images_base64": []
+      }
+    }
+  },
+  {
+    "chunk_id": 2,
+    "enhanced_content": "Important: This is fictional sample data created for software testing. It does not describe a real library or real users.\n\nRAG Multimodal Test Document\n\nPage 1\n\n1. System Overview\n\nThe Smart Library Management System (SLMS) is a fictional application designed to help a small community library manage books, members, borrowing activity, and overdue reminders. Staff use a web dashboard to register books and members. Readers can search the catalogue and view whether a book is available. The system stores catalogue records separately from borrowing transactions.",
+    "metadata": {
+      "original_content": {
+        "raw_text": "Important: This is fictional sample data created for software testing. It does not describe a real library or real users.\n\nRAG Multimodal Test Document\n\nPage 1\n\n1. System Overview\n\nThe Smart Library Management System (SLMS) is a fictional application designed to help a small community library manage books, members, borrowing activity, and overdue reminders. Staff use a web dashboard to register books and members. Readers can search the catalogue and view whether a book is available. The system stores catalogue records separately from borrowing transactions.",
+        "tables_html": [],
+        "images_base64": []
+      }
+    }
+  },
+  {
+    "chunk_id": 3,
+    "enhanced_content": "3.3 Key-value facts\n\nSystem name: Smart Library Management System Short name: SLMS Maximum active loans per member: 5 Standard loan duration: 14 calendar days Reminder worker schedule: Daily at 07:00 Staff weekly report: Monday at 08:00 Database: PostgreSQL Example deployment region: Mumbai, India\n\nDatabase: PostgreSQL\n\nRAG Multimodal Test Document\n\nPage 4\n\n4. Frequently Asked Questions\n\nQ1. Which book has the most available copies?\n\nPython for Everyone (B-101) has four available copies, which is the highest number in the sample catalogue.",
+    "metadata": {
+      "original_content": {
+        "raw_text": "3.3 Key-value facts\n\nSystem name: Smart Library Management System Short name: SLMS Maximum active loans per member: 5 Standard loan duration: 14 calendar days Reminder worker schedule: Daily at 07:00 Staff weekly report: Monday at 08:00 Database: PostgreSQL Example deployment region: Mumbai, India\n\nDatabase: PostgreSQL\n\nRAG Multimodal Test Document\n\nPage 4\n\n4. Frequently Asked Questions\n\nQ1. Which book has the most available copies?\n\nPython for Everyone (B-101) has four available copies, which is the highest number in the sample catalogue.",
+        "tables_html": [],
+        "images_base64": []
+      }
+    }
+  }
+]

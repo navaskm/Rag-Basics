@@ -1,0 +1,52 @@
+1. Basic retrieval questions
+These test whether your RAG system can retrieve simple facts.
+1. What is the full name of SLMS?
+2. Which database does the Smart Library Management System use?
+3. What is the standard borrowing period?
+4. How many books can a standard member borrow at one time?
+5. When does the daily reminder worker run?
+6. Which deployment region is mentioned in the document?
+
+
+2. Table extraction questions
+These test whether your PDF loader can extract tables correctly.
+7. How many available copies does Python for Everyone have?
+8. Which book has zero available copies?
+9. What is the category of book B-104?
+10. What is the due date of Arun's loan?
+11. Which loan belongs to Nila?
+12. What is the status of loan L-501?
+13. Which book has the fewest available copies other than B-103?
+
+
+3. Multi-chunk retrieval questions
+These test whether your retriever can find information from different sections.
+14. Which member has an overdue book, and what is that book's availability status?
+15. Explain the borrowing rules for a standard member.
+16. What happens when a returned book is marked as damaged?
+17. Compare the daily reminder worker and weekly staff report schedules.
+18. Which book is associated with the overdue transaction, and what is its category?
+
+
+4. Image and diagram understanding questions
+These test multimodal capabilities.
+19. What are the main stages in the RAG architecture diagram?
+20. What happens after text extraction and cleaning?
+21. Which component stores the vectors?
+22. What is the purpose of the retriever?
+23. How does information flow from source files to the final LLM response?
+
+
+Important
+ These questions require understanding the diagram. A text-only PDF loader may not be able to answer them.
+5. Reasoning questions
+These test whether your RAG system can combine facts and apply rules.
+24. Can a member borrow B-103? Explain why.
+25. If a member already has five active loans, can they borrow another book?
+26. If a book is returned two days before its due date, when should the first reminder have been prepared?
+27. Which book has the highest availability, and how many copies are available?
+28. Why can't a book marked as damaged immediately increase the available-copy count?
+6. Hallucination testing
+These are especially important. Your RAG system should not invent answers.
+29. What is the name of the library manager?
+30. How many branches does the library have?
